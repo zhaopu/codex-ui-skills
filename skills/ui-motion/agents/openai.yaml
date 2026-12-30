@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页 UI 动效"
+  short_description: "按需实现液态玻璃、布局过渡、数字滚动、拖拽排序和按钮反馈"
+  default_prompt: "用 $ui-motion 优化当前页面的交互动效，先看项目已有组件，按需选库并验证减少动态效果时的体验。"
